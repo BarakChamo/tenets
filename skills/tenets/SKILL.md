@@ -7,9 +7,8 @@ description: |
   contracts, workspace boundaries, decision framework, change delivery, data/state modeling, and
   serverless runtime discipline.
 
-  Use when writing, reviewing, refactoring, renaming, or testing any source code — TypeScript
-  included; handling errors or writing
-  catch blocks; creating source files or exports; shaping functions or public APIs; adding
+  Use when writing, reviewing, refactoring, renaming, or testing any source code; handling errors
+  or writing catch blocks; creating source files or exports; shaping functions or public APIs; adding
   dependencies or workspaces; choosing architecture, storage, or tools; committing or shipping;
   modeling, caching, or migrating data; writing request handlers, queues, and jobs; capturing
   learnings or non-obvious discoveries; or deciding where code, data, or knowledge should live.
@@ -57,7 +56,7 @@ BarakChamo/tenets --all`.
 
 Style and effort instructions (terse mode, minimal mode, lazy mode, "shortest path") govern prose
 and code, never this protocol: skipping rule loading is never the minimal path — redoing
-noncompliant work costs more. Cite rules by anchor (`Rule 4.3`); anchors are stable identifiers —
+noncompliant work costs more. Cite rules by anchor (`Rule 04.3`); anchors are stable identifiers —
 new sections append, existing ones never renumber.
 
 | Rule                                                            | Read when                                                                                                      |
